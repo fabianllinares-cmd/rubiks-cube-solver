@@ -41,3 +41,13 @@ Tests exercise random legal states, impossible states, complete solver results a
 ## References and licenses
 
 User-supplied diagrams are retained as reference material. Their original source and redistribution rights have not been established; review before publishing the repository publicly. cubejs is MIT licensed; see its bundled license. This app is not affiliated with Rubik’s.
+
+## Apple Cube learning guide
+
+Open **Learn the moves → Apple Cube** for five stages: stem-side cross, first-layer corners, middle edges, final cross, final corner orientation. Each card includes a holding position, surface-fit checkpoint, original schematic illustration, and a time-stamped video link. Single-row SVG notation strips have exact move labels and an independent player with previous/next, repeat, speed and pause controls. Practice progress stays in this browser’s local storage.
+
+This is a guided physical-puzzle lesson, not an Apple Cube state solver or shape simulation. The standard color-entry solver remains for a standard 3×3. Gray and cyan on illustrations are instructional highlights, not extra puzzle colors.
+
+Source: [Cube Area FUN’s Apple Cube video](https://www.youtube.com/watch?v=jXudJ32a4Wo) and [the creator’s published diagrams](https://cubearea.fun/apple-cube-3x3/). Video chapter times: 0:50, 4:00, 6:47, 8:36, 10:18. The transcript and all four linked algorithm schemes were inspected; the video picture buffered in the research browser, so visual correspondence to every demonstrated turn could not be checked. Illustrations are newly generated schematic targets, not video frames.
+
+The first-corner sequence is `U R U' R'`. Middle insertions are rendered as equivalent fixed-grip eight-move sequences; the video regrips midway. Final edges use `F R U R' U' F'`. The last corner algorithm is **`U R' U' R` with the last layer facing front**, as shown in the creator’s “dislike” diagram; move only F between corners. Do not mix this holding position with a different down-face corner-twist convention.
