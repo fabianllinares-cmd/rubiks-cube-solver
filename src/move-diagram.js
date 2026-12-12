@@ -25,6 +25,9 @@ export function moveDiagram(move, label=true) {
  }else if(face==='F'){
   arrow=inverse?'<path d="M75 110 C110 74 77 40 42 57" fill="none" stroke="#111" stroke-width="5"/><polygon points="34,61 45,45 48,63" fill="#111"/>':'<path d="M35 104 C10 70 42 43 73 60" fill="none" stroke="#111" stroke-width="5"/><polygon points="80,67 64,61 77,51" fill="#111"/>';
  }
+ if(face==='B'){
+  arrow='<text x="72" y="85" text-anchor="middle" font-family="Arial" font-size="17" fill="#111">Back face</text><text x="72" y="109" text-anchor="middle" font-family="Arial" font-size="14" fill="#111">'+(inverse?'90° CCW':'90° CW')+'</text>';
+ }
  const code=moveCode(move);
  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 145 ${label?165:142}" role="img" aria-label="${code}"><rect width="145" height="165" fill="white"/>${polys.join('')}${arrow}${half?'<text x="115" y="125" font-size="18" fill="#111">2</text>':''}${label?`<text x="71" y="158" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#111">${code}</text>`:''}</svg>`;
 }

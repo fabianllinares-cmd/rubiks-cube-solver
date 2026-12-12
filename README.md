@@ -51,3 +51,15 @@ This is a guided physical-puzzle lesson, not an Apple Cube state solver or shape
 Source: [Cube Area FUN’s Apple Cube video](https://www.youtube.com/watch?v=jXudJ32a4Wo) and [the creator’s published diagrams](https://cubearea.fun/apple-cube-3x3/). Video chapter times: 0:50, 4:00, 6:47, 8:36, 10:18. The transcript and all four linked algorithm schemes were inspected; the video picture buffered in the research browser, so visual correspondence to every demonstrated turn could not be checked. Illustrations are newly generated schematic targets, not video frames.
 
 The first-corner sequence is `U R U' R'`. Middle insertions are rendered as equivalent fixed-grip eight-move sequences; the video regrips midway. Final edges use `F R U R' U' F'`. The last corner algorithm is **`U R' U' R` with the last layer facing front**, as shown in the creator’s “dislike” diagram; move only F between corners. Do not mix this holding position with a different down-face corner-twist convention.
+
+Centre alignment adds three complete playable sequences. Quarter turns rotate U and F in opposite directions; the inverse reverses both. All three are tested to restore every edge and corner and to have the advertised net centre rotations. Reference: https://www.dhushara.com/cubes/index.htm
+
+The third puzzle tab, Picture Cube, contains the independent centre-alignment guide with 180° and both 90° corrections. Apple Cube retains its original five steps.
+
+## Additional puzzle guides
+
+Learn the moves includes separate 2×2 Cube and Pyraminx tabs. The 2×2 guide covers first-layer corners, corner placement (including adjacent and diagonal swaps), and final twists. The Pyraminx guide covers tips, axial centres, first-layer edges, and final edge cycling/flipping with explicit 120° notation. Both have puzzle-specific SVG turn diagrams, independent playback, speeds, repeat controls, and saved practice progress. These are physical-puzzle guides; the colour-entry automatic solver remains a standard 3×3 solver. Tests independently verify the advertised corner swaps and Pyraminx last-layer edge effects.
+
+## Languages
+
+The header selector switches between English, Spanish and German without resetting the cube, current puzzle tab or playback position. All five guides, status text, errors, move descriptions, diagram labels and accessibility labels are translated. Standard move letters stay unchanged. Browser language supplies the initial default; local storage remembers the selection. Add ?lang=en, ?lang=es or ?lang=de to share a language-specific link. Original third-party reference images and linked videos retain their original content.
